@@ -1,0 +1,9 @@
+{
+  "description": "Transpiles TS files to JS inside the scripts folder.",
+  "filters": [
+    {
+      "runWith": "deno",
+      "script": "./index.ts"
+    }
+  ]
+}
