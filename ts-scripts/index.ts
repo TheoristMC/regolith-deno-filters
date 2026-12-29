@@ -2,6 +2,8 @@ import { expandGlob } from "@std/fs/expand-glob";
 import { writeFile, unlink } from "node:fs/promises";
 import { join } from "node:path";
 
+// https://github.com/MajestikButter/Regolith-Filters/blob/main/ts_transpiler/index.js
+
 const defaults = {
   src: join("BP", "scripts"),
   options: {} as Record<string, unknown>,
